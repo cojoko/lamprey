@@ -1,0 +1,24 @@
+[package]
+name = "lamprey"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.86.0"
+description = "A k9s-style TUI template for building terminal monitoring apps"
+
+[dependencies]
+ratatui = { version = "0.30", features = ["crossterm"] }
+crossterm = { version = "0.29", features = ["event-stream"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+nucleo-matcher = "0.3"
+clap = { version = "4", features = ["derive"] }
+color-eyre = "0.6"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+async-trait = "0.1"
+dirs = "6"
+humantime-serde = "1"
+unicode-width = "0.2"
+futures = "0.3"

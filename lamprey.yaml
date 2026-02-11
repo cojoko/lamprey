@@ -1,0 +1,46 @@
+# Lamprey configuration
+
+# Active context
+context: default
+
+# Available contexts
+contexts:
+  default:
+    endpoint: "http://localhost:8080"
+
+# Defaults
+refresh_interval: 5s
+default_scope: example
+
+# Keybindings (override defaults)
+keybindings:
+  global:
+    q: quit
+    ":": command_mode
+    "/": filter_mode
+    "?": help
+    Esc: back
+  table:
+    j: down
+    k: up
+    g: home
+    G: end
+    Enter: select
+
+# Theme (override defaults)
+theme:
+  header:
+    fg: yellow
+    bold: true
+  selected:
+    bg: "#3a3a5a"
+  error:
+    fg: red
+  breadcrumb:
+    fg: cyan
+  status_bar:
+    fg: white
+    bg: "#2a2a3a"
+  filter_highlight:
+    fg: green
+    bold: true
